@@ -1,0 +1,48 @@
+dizi = ['gulsenem', 'nasiba', 'guncha', 'huseyin']
+def veli(sist):
+    try:
+        sayac=0
+        while True:
+            y=(sist[sayac])
+            sayac+=1
+    except:
+        return sayac
+a=veli(dizi)
+print(type(a))
+print(a)
+
+def tekil():
+    if deger%2==0:
+        print('cift')
+    else:
+        print('tek')
+
+        def rsi(deger):
+            if deger<20:
+                print('alim yap')
+            elif deger>80:
+                print('lot satisi yap')
+            else:
+                print('pozisyonu koru')
+
+
+
+
+
+
+
+from betik import *
+diziler=['Gulsenem','Nasiba','Guncha','Guncha'],
+['Gulsenem'],
+['Gulsenem','Nasiba','Guncha'],
+['Gulsenem','Nasiba','Guncha','Guncha']
+for i in diziler:
+    say=veli(i)
+    print(say)
+    tekil(say)
+
+import random
+from betik import rsi
+while True:
+    r=random.randint(1,100)
+
